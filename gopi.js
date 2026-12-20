@@ -1,7 +1,7 @@
 var name="gopi"
 var age=22
 let details={
-    name:name,
+    name:gopi,
     age:age
 }
 console.log(details)
